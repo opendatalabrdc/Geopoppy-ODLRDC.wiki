@@ -2,7 +2,7 @@ Welcome to the Geopoppy-OpenDataLab RDC wiki!
 
 
 
-* 1.[Matériel](https://github.com/opendatalabrdc/Geopoppy-ODLRDC/wiki/1.Mat%C3%A9riel)
+* [1. Matériel](https://github.com/opendatalabrdc/Geopoppy-ODLRDC/wiki/1.Mat%C3%A9riel)
 * [2. Installation](https://github.com/jancelin/geo-poppy/wiki/2.-Installation)
 * 3 . Paramétrage
    * [3.1. Construction de la base de données](https://github.com/jancelin/geo-poppy/wiki/3.1.-Construction-de-la-base-de-donn%C3%A9es)
