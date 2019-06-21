@@ -11,7 +11,7 @@ Welcome to the Geopoppy-OpenDataLab RDC wiki!
    * [3.4. Publication du projet sur le-RaspberryPi par FTP](https://github.com/opendatalabrdc/Geopoppy-ODLRDC/wiki/3.4.Publication-du-projet-sur-le-RaspberryPi-par-FTP)
    * [3.5. Customiser Lizmap coté client (JavaScript)](https://github.com/opendatalabrdc/Geopoppy-ODLRDC/wiki/3.5.Customiser-Lizmap-cot%C3%A9-client-(JavaScript))
    * [3.6. Génération du cache pour les ortho et fond OSM](https://github.com/opendatalabrdc/Geopoppy-ODLRDC/wiki/3.6.G%C3%A9n%C3%A9rer-du-cache-pour-les-ortho-et-fond-OSM)
-* [4. Sauvegarde de la SD](https://github.com/jancelin/geo-poppy/wiki/4.-Sauvegarde-de-la-SD)
+* [4. Sauvegarde de la SD](https://github.com/opendatalabrdc/Geopoppy-ODLRDC/wiki/4.Sauvegarde-de-la-SD)
 * [5. Synchronisation des données](https://github.com/jancelin/geo-poppy/wiki/5.-Synchronisation-des-donn%C3%A9es)
 * [6. GPS tracking](https://github.com/jancelin/geo-poppy/wiki/6.-GPS-Tracking)
 * [7 Sense hat](https://github.com/jancelin/geo-poppy/wiki/7.-Sense-Hat)
