@@ -15,7 +15,7 @@ Welcome to the Geopoppy-OpenDataLab RDC wiki!
 * [5. Synchronisation des données](https://github.com/opendatalabrdc/Geopoppy-ODLRDC/wiki/5.Synchronisation-des-donn%C3%A9es)
 * [6. GPS Tracking](https://github.com/opendatalabrdc/Geopoppy-ODLRDC/wiki/6.GPS-Tracking)
 * [7. Sense Hat](https://github.com/opendatalabrdc/Geopoppy-ODLRDC/wiki/7.Sense-Hat)
-* [8. Externaliser les données sur clef usb](https://github.com/jancelin/geo-poppy/wiki/8.-externaliser-les-donn%C3%A9es-sur-clef-usb)
+* [8. Externaliser les données sur clef usb](https://github.com/opendatalabrdc/Geopoppy-ODLRDC/wiki/8.Externaliser-les-donn%C3%A9es-sur-clef-usb)
 
 * [9. Docker](https://github.com/jancelin/geo-poppy/wiki/9.-Docker)
 
