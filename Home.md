@@ -3,7 +3,7 @@ Welcome to the Geopoppy-OpenDataLab RDC wiki!
 
 
 * [1. Matériel](https://github.com/opendatalabrdc/Geopoppy-ODLRDC/wiki/1.Mat%C3%A9riel)
-* [2. Installation](https://github.com/jancelin/geo-poppy/wiki/2.-Installation)
+* [2. Installation](https://github.com/opendatalabrdc/Geopoppy-ODLRDC/wiki/2.Installation)
 * 3 . Paramétrage
    * [3.1. Construction de la base de données](https://github.com/jancelin/geo-poppy/wiki/3.1.-Construction-de-la-base-de-donn%C3%A9es)
    * [3.2. Intégration des données en base depuis QGIS](https://github.com/jancelin/geo-poppy/wiki/3.2.-Int%C3%A9gration-des-donn%C3%A9es-en-base-depuis-QGIS)
