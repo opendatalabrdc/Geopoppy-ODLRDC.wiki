@@ -8,7 +8,7 @@ Welcome to the Geopoppy-OpenDataLab RDC wiki!
    * [3.1. Construction de la base depuis QGIS](https://github.com/opendatalabrdc/Geopoppy-ODLRDC/wiki/3.1.Construction-Sauvegarde-de-la-base-de-donn%C3%A9es)
    * [3.2. Intégration des données en base depuis QGIS](https://github.com/opendatalabrdc/Geopoppy-ODLRDC/wiki/3.2.Int%C3%A9gration-des-donn%C3%A9es-en-base-depuis-QGIS)
    * [3.3. Le projet QGIS et la configuration avec Lizmap](https://github.com/opendatalabrdc/Geopoppy-ODLRDC/wiki/3.3.Le-projet-QGIS-et-la-configuration-avec-Lizmap)
-   * [3.4. Publication du projet sur le RaspberryPi par FTP](https://github.com/jancelin/geo-poppy/wiki/3.4.-Publication-du-projet-sur-le-RaspberryPi-par-FTP)
+   * [3.4. Publication du projet sur le-RaspberryPi par FTP](https://github.com/opendatalabrdc/Geopoppy-ODLRDC/wiki/3.4.Publication-du-projet-sur-le-RaspberryPi-par-FTP)
    * [3.5. Customiser Lizmap coté client (JavaScript)](https://github.com/jancelin/geo-poppy/wiki/3.5.-Customiser-Lizmap-cot%C3%A9-client-(JavaScript))
    * [3.6. Génération du cache pour les ortho et OSM](https://github.com/jancelin/geo-poppy/wiki/3.6-g%C3%A9n%C3%A9rer-du-cache-pour-les-ortho-et-fond-OSM)
 * [4. Sauvegarde de la SD](https://github.com/jancelin/geo-poppy/wiki/4.-Sauvegarde-de-la-SD)
